@@ -1,43 +1,34 @@
-# Mini Projet DevOps
+# Mini Projet DevOps – CI/CD et Docker
 
-Projet DevOps simple utilisant Node.js, Docker et GitHub Actions.
+Projet DevOps simple utilisant **Node.js**, **Docker**, et **GitHub Actions**, avec monitoring via **Prometheus** et **Grafana**.
+
+---
 
 ## Description
 
-Ce projet est une API Node.js simple conteneurisée avec Docker et automatisée avec CI/CD grâce à GitHub Actions.
+Cette application est une **API Node.js simple**, conteneurisée avec Docker et automatisée grâce à un pipeline **CI/CD GitHub Actions**.
 
-L'objectif est de démontrer les bonnes pratiques DevOps :
+L’objectif est de démontrer les bonnes pratiques DevOps :  
 
-gestion du code avec GitHub
+- Gestion du code avec **GitHub**  
+- Conteneurisation avec **Docker**  
+- Automatisation du pipeline avec **GitHub Actions**  
+- Monitoring avec **Prometheus** et **Grafana**  
 
-conteneurisation avec Docker
+---
 
-automatisation du pipeline avec GitHub Actions
-## Technologies
+## Technologies utilisées
 
-- Node.js
-- Docker
-- GitHub Actions
-- Prometheus
-- Grafana
+- Node.js  
+- Docker & Docker Hub  
+- GitHub Actions (CI/CD)  
+- Prometheus  
+- Grafana  
+
+---
 
 ## Lancer l'application
 
-docker build -t mini-projet-devops .
-docker run -p 3000:3000 mini-projet-devops
-
-Accès :
-http://localhost:3000
-
-## Monitoring
-
-docker compose up -d
-
-Application :
-http://localhost:3000
-
-Prometheus :
-http://localhost:9090
-
-Grafana :
-http://localhost:3001
+1. Construire l’image Docker :  
+```bash
+docker build -t hachem74/mini-projet-devops .
